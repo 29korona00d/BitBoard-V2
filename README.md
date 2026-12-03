@@ -1,2 +1,2 @@
 # BitBoard-V2
-Koltseghatekony FPGA fejlesztopanel, nyilt forraskodu KiCad fajlokkal. A panel az iCE40HX1K-VQ100 FPGA chipen alapszik, es a panelre integralva van a programozast elvegzo ESP-12F is, ezek mellet tobb kezeloszerv is, ami a hardverlairo nyelvek tanulasat segitik.
+Költséghatékony FPGA fejlesztőpanel, nyílt forráskódú KiCad fájlokkal. A panel az iCE40HX1K-VQ100 FPGA chipen alapszik, es a panelre integrálva van a programozást elvégző ESP-12F is, ezek mellet több kezelőszerv is, ami a hardverleíró nyelvek tanulását segítik.
